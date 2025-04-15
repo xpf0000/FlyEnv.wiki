@@ -27,3 +27,5 @@ npm install
 ```bash
 npm run dev
 ```
+
+Read more in [DEV.md](https://github.com/xpf0000/FlyEnv/blob/master/DEV.md)
