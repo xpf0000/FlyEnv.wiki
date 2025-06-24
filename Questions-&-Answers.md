@@ -14,7 +14,7 @@ Windows:
 * %ProgramFiles%\PhpWebStudy-Data
 * %AppData%\PhpWebStudy
 
-### What is the default passwords for logging in to MariaDb and MySQL?
+### What is the default password for logging in to MariaDb and MySQL?
 
 * Username: root
 * Password: root
